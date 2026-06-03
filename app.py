@@ -10,6 +10,10 @@ def landing_page_greeting():
 def home():
     return landing_page_greeting()
 
+@app.route("/coins")
+def coins():
+     return "hello"
+
 @app.route("/db-health")
 def db_health():
     try:
